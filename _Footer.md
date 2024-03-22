@@ -1,7 +1,7 @@
-###  Click the following links for respective content
+###  Click the following links for the respective content:
 
 ###  R Help Sessions
 
-### Tableau Help Sessions
+### [Tableau Help Sessions](https://github.com/mshanker1/MSBA_Help/wiki/Tableau-Help-Sessions)
 
 ### Think Like an Analyst Series
