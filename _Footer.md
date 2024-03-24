@@ -1,6 +1,6 @@
 ###  Click the following links for the respective content:
 
-###  R Help Sessions
+### [R Help Sessions](https://github.com/mshanker1/MSBA_Help/wiki/R-Help-Sessions)
 
 ### [Tableau Help Sessions](https://github.com/mshanker1/MSBA_Help/wiki/Tableau-Help-Sessions)
 
