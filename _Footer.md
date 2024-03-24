@@ -4,4 +4,4 @@
 
 ### [Tableau Help Sessions](https://github.com/mshanker1/MSBA_Help/wiki/Tableau-Help-Sessions)
 
-### Think Like an Analyst Series
+### [Think Like an Analyst Series](https://github.com/mshanker1/MSBA_Help/wiki/Think-Like-an-Analyst)
